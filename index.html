@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khu Du Lịch </title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f2f2f2;
+}
+
+header{
+background:#7b7c2e;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+display:flex;
+justify-content:center;
+background:#fbff00;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+padding:15px 20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+background:#fffb00;
+}
+
+.banner{
+height:400px;
+background:url("https://scontent-hkg1-2.xx.fbcdn.net/v/t1.15752-9/643792834_1249313440518038_7123835148141777618_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=104&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeE4Gg_LaNAtchG3g4ygfCzBgkVu7uUm6H2CRW7u5SbofcOb61j4jF7e78KOiRQ9X9K3G9WEAr6djYj9hmOoLwtA&_nc_ohc=_-1WBmxoeuoQ7kNvwEPxTKj&_nc_oc=AdmOiOIHgs8heUIG-cdCGyJ3pebXRkY85gxDmFgJKigbSZ8_txiOGGExFV2SViXKSThbO9gmLZEkVDa4eCXL1HCm&_nc_zt=23&_nc_ht=scontent-hkg1-2.xx&_nc_ss=8&oh=03_Q7cD4wFYPcHnWXBrWF-LbAWnaUspDBBoLxg1GeOo99DoXjTMCQ&oe=69D6F50C") center;
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:35px;
+font-weight:bold;
+text-shadow:0 0 10px black;
+text-align:center;
+padding:20px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+h2{
+margin-bottom:20px;
+color:#333;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+text-align:center;
+}
+
+.price{
+color:red;
+font-size:20px;
+margin-top:10px;
+font-weight:bold;
+}
+
+.contact{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+.banner{
+font-size:25px;
+height:250px;
+}
+
+nav{
+flex-direction:column;
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Bo Dap IsLand </h1>
+<p>Thiên nhiên – Trải nghiệm – Giải trí</p>
+</header>
+
+<nav>
+<a href="#gioithieu">Giới thiệu</a>
+<a href="#dichvu">Trò chơi</a>
+<a href="#lienhe">Liên hệ</a>
+</nav>
+
+<div class="banner">
+Khám phá khu du lịch tuyệt đẹp
+</div>
+
+<div class="container" id="gioithieu">
+
+<h2>Giới thiệu</h2>
+
+<p>
+Khu du lịch Hai Bờ Đập là điểm đến lý tưởng để nghỉ dưỡng và vui chơi.
+Tại đây có nhiều hoạt động thú vị như Bay Dù Lượng, 
+Jetski, Phao Chuối, Sofa, Đi Bộ Dưới Lòng Đại Dương.
+</p>
+
+</div>
+
+<div class="container" id="dichvu">
+
+<h2>Trò chơi & dịch vụ</h2>
+
+<div class="services">
+
+<div class="card">
+<img src="https://cdn.getyourguide.com/image/format=auto,fit=crop,gravity=auto,quality=60,width=450,height=450,dpr=2/tour_img/637fbe8a9b1ec.png">
+<div class="card-content">
+<h3>Jetski  </h3>  
+<p class="price">600.000đ / 10 phút
+    1.000.000đ / 20 phút
+    1.500.000đ / 30 phút
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://tourduluon.vn/wp-content/uploads/2024/02/cano-keo-du-bay-da-nang-1.jpg">
+<div class="card-content">
+<h3>Dù Bay</h3>
+<p class="price">800.000đ / 1 người
+    1.300.000đ / 2 người
+</p>
+</div>
+</div>
+
+
+<div class="card">
+<img src="https://tokyocamera.vn/wp-content/uploads/2021/11/DJI-Mavic-3-Cine-DroneDJ-Featured-Image-1400x700.jpeg">
+<div class="card-content">
+<h3>Quay Video Bằng FlyCam</h3>
+<p class="price">300.000đ / 1 lượt
+   
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://halongcruisecenter.com/pic/News/images/ha-long/phao-chuoi(1).jpg">
+<div class="card-content">
+<h3>Phao Chuối</h3>
+<p class="price">800.000đ / 5 người</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTjhIgDfBHy5_jI7iXznqxvlE5jEgi1NsDPQ&s">
+<div class="card-content">
+<h3>SoFa Bay</h3>
+<p class="price">800.000đ / 3 người</p>
+</div>
+</div>
+
+
+
+
+<div class="card">
+<img src="https://salindaresort.com/uploads/articles/131/di-bo-duoi-bien-phu-quoc-nhung-dieu-can-biet-truoc-khi-di.jpg">
+<div class="card-content">
+<h3>Đi Bộ Đưới Đáy Biển</h3>
+<p class="price">600.000đ / 1 người
+    200.000đ / 1 clip quay</p>
+</p>
+</div>
+</div>
+
+
+<a href="https://zalo.me/0337672556" target="_blank" class="zalo-chat">
+💬 Chat Zalo
+</a>
+
+
+
+
+<a href="https://m.me/tenfacebook" target="_blank" class="messenger-chat">
+💬 Messenger
+</a>
+
+<style>
+.messenger-chat{
+position:fixed;
+bottom:70px;
+right:20px;
+background:#006AFF;
+color:white;
+padding:12px 18px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+</style>
+
+<style>
+.zalo-chat{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#00ff0d;
+color:white;
+padding:12px 18px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(196, 196, 196, 0.2);
+}
+</style>
+
+</div>
+
+</div>
+
+<div class="container" id="lienhe">
+
+<h2>Liên hệ</h2>
+
+<div class="contact">
+
+<p>📍 Địa chỉ: Khu du lịch Bo Dap, Nam Du, kiên Hải</p>
+<p>📞 Điện thoại: 0961999972 - 0337672556
+</p>
+<p>📧 Email: bodapisland@gmail.com</p>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Khu du lịch Bo Dap</p>
+</footer>
+
+</body>
+</html>
